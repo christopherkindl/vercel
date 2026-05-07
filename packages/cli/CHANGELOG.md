@@ -1,5 +1,18 @@
 # vercel
 
+## 53.3.0
+
+### Minor Changes
+
+- 3b368bd: Add `--format=json` support to `vercel project token`, direct token output to stdout instead of stderr.
+- 34f595a: Extract CLI global config and auth config helpers into new `@vercel/cli-config`, use `@effect/schema` for config validation.
+
+### Patch Changes
+
+- Updated dependencies [34f595a]
+  - @vercel/cli-config@0.1.0
+  - @vercel/static-build@2.9.22
+
 ## 53.2.0
 
 ### Minor Changes

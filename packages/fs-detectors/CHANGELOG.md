@@ -1,5 +1,11 @@
 # @vercel/fs-detectors
 
+## 6.1.2
+
+### Patch Changes
+
+- 1e08c83: [services] error on framework = "services" but no services configured
+
 ## 6.1.1
 
 ### Patch Changes
